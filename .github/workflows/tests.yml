@@ -26,13 +26,13 @@ jobs:
       - name: Tests
         run: pytest -q
       - name: Primary benchmarks
-        run: python evals/run_benchmarks.py
+        run: python -m evals.run_benchmarks
       - name: Held-out reproducibility suite
-        run: python evals/heldout_suite.py
+        run: python -m evals.heldout_suite
       - name: Minimal example
-        run: python examples/minimal.py
+        run: python -m examples.minimal
       - name: Complete example
-        run: python examples/complete.py
+        run: python -m examples.complete
       - name: Smoke run
         run: python run.py
       - name: Upload held-out results
